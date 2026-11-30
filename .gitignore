@@ -1,0 +1,24 @@
+# Node / JS
+node_modules/
+dist/
+coverage/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Audit runtime outputs
+audit-backups/
+quarantine/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
